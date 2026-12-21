@@ -1,0 +1,18 @@
+{
+  "name": "Microsystems Field Sales",
+  "short_name": "Microsystems",
+  "description": "Smart Field Sales and Outlet Intelligence Platform for Tamil Nadu iPhone distribution.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
