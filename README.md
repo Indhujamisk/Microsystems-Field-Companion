@@ -2,6 +2,26 @@
 
 A mobile-first Progressive Web Application (PWA) for Business Development Managers (BDMs) and a desktop-first Management Dashboard for an iPhone distribution business operating across Tamil Nadu.
 
+## 🔗 Live Demo
+
+**App:** https://microsystems-field-companion-1.onrender.com/
+
+**API health check:** https://microsystems-field-companion.onrender.com/api/health
+
+> ⏳ **Note:** This MVP runs on Render's free tier. If the app has been idle, the first load or login can take **30-60 seconds** while the backend wakes up. Please wait and retry once if you see a network error.
+
+### Demo Login Credentials
+
+| Role | Username | Password |
+|------|----------|----------|
+| BDM (Madurai) | `bdm.madurai` | `Demo@2026` |
+| BDM (Chennai) | `bdm.chennai` | `Demo@2026` |
+| Manager | `manager` | `Demo@2026` |
+| Admin | `admin` | `Demo@2026` |
+
+**Demo OTP (visit verification step):** `246810`
+
+*All data in the live demo is demonstration data. Uploaded photos are not permanent on the free tier.*
 ## 1. Product Overview
 
 The platform digitises the BDM daily field workflow around **12 territories**, **820 outlets**, **2,142 monthly billing rows**, and **5,904 preserved historical visit logs**:
